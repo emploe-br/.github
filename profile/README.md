@@ -1,6 +1,6 @@
 # EMPLOE
 
-### Dá liberdade pra quem faz acontecer.
+### Liberdade pra quem faz acontecer.
 
 Inteligência artificial, automação de processos e inteligência empresarial aplicadas aos desafios reais das pequenas e médias empresas brasileiras.
 
